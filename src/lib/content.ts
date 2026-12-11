@@ -210,7 +210,7 @@ const pt: Dict = {
     },
     projects: [
       {
-        name: "Yala Exam AI",
+        name: "Projeto EdTech / IA",
         sector: "EdTech / IA",
         type: "Web app (SaaS)",
         year: "2026",
@@ -221,7 +221,7 @@ const pt: Dict = {
         href: "https://github.com/dudu-spec/Yala-exam-AI",
       },
       {
-        name: "NeuroBoost",
+        name: "Projeto Suplementos",
         sector: "Suplementos / Saúde",
         type: "Landing page",
         year: "2025",
@@ -231,7 +231,7 @@ const pt: Dict = {
         featured: true,
       },
       {
-        name: "SolarPrime",
+        name: "Projeto Energia Solar",
         sector: "Energia Solar",
         type: "Landing page",
         year: "2025",
@@ -241,7 +241,7 @@ const pt: Dict = {
         featured: true,
       },
       {
-        name: "JurisConnect",
+        name: "Projeto Legaltech",
         sector: "Legaltech",
         type: "Landing page",
         year: "2025",
@@ -251,7 +251,7 @@ const pt: Dict = {
         featured: false,
       },
       {
-        name: "Casa Verde Construtora",
+        name: "Projeto Construção Civil",
         sector: "Construção Civil",
         type: "Site institucional",
         year: "2025",
@@ -712,7 +712,7 @@ export const en: Dict = {
     },
     projects: [
       {
-        name: "Yala Exam AI",
+        name: "EdTech / AI Project",
         sector: "EdTech / AI",
         type: "Web app (SaaS)",
         year: "2026",
@@ -723,7 +723,7 @@ export const en: Dict = {
         href: "https://github.com/dudu-spec/Yala-exam-AI",
       },
       {
-        name: "NeuroBoost",
+        name: "Supplements Project",
         sector: "Supplements / Health",
         type: "Landing page",
         year: "2025",
@@ -733,7 +733,7 @@ export const en: Dict = {
         featured: true,
       },
       {
-        name: "SolarPrime",
+        name: "Solar Energy Project",
         sector: "Solar Energy",
         type: "Landing page",
         year: "2025",
@@ -743,7 +743,7 @@ export const en: Dict = {
         featured: true,
       },
       {
-        name: "JurisConnect",
+        name: "Legaltech Project",
         sector: "Legaltech",
         type: "Landing page",
         year: "2025",
@@ -753,7 +753,7 @@ export const en: Dict = {
         featured: false,
       },
       {
-        name: "Casa Verde Construtora",
+        name: "Construction Project",
         sector: "Construction",
         type: "Business website",
         year: "2025",
