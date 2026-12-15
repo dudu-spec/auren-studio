@@ -219,6 +219,7 @@ const pt: Dict = {
         palette: ["#0f172a", "#22d3ee"],
         featured: true,
         href: "https://github.com/dudu-spec/Yala-exam-AI",
+        image: "/portfolio/yala-exam-ai-home.png",
       },
       {
         name: "Projeto Suplementos",
@@ -721,6 +722,7 @@ export const en: Dict = {
         palette: ["#0f172a", "#22d3ee"],
         featured: true,
         href: "https://github.com/dudu-spec/Yala-exam-AI",
+        image: "/portfolio/yala-exam-ai-home.png",
       },
       {
         name: "Supplements Project",
