@@ -1,24 +1,42 @@
-import type { Metadata, Viewport } from "next";
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { ProjectShell } from "@/components/projects/ProjectShell";
 
 export const metadata: Metadata = {
-  title: "SolarPrime | Energia Solar Residencial e Comercial - Economize até 95%",
-  description: "Instalação de painéis solares com calculadora de economia, financiamento BNDES, garantia 25 anos. Orçamento grátis em 24h. 500+ instalações.",
+  title: {
+    absolute: "SolarPrime — Energia solar com calculadora de economia · AUREN",
+  },
+  description:
+    "Landing page de energia solar com calculadora de economia em tempo real, processo em 5 etapas, FAQ e orçamento via WhatsApp. Projeto conceitual desenvolvido pela AUREN.",
+  alternates: { canonical: "/projetos/solarprime" },
   openGraph: {
-    title: "SolarPrime | Energia Solar Inteligente",
-    description: "Economize até 95% na conta de luz. Financiamento BNDES, garantia 25 anos. Orçamento grátis.",
+    title: "SolarPrime — Energia solar que se paga sozinha",
+    description:
+      "Simule sua economia em segundos, veja o payback estimado e peça o orçamento.",
     type: "website",
-    images: [{ url: "/og-solarprime.jpg", width: 1200, height: 630 }],
+    url: "/projetos/solarprime",
   },
   twitter: { card: "summary_large_image" },
-  robots: { index: true, follow: true },
 };
 
-export const viewport: Viewport = {
-  themeColor: "#08080a",
-  width: "device-width",
-  initialScale: 1,
-};
-
-export default function SolarPrimeLayout({ children }: { children: React.ReactNode }) {
-  return children;
+export default function SolarPrimeLayout({ children }: { children: ReactNode }) {
+  return (
+    <ProjectShell
+      name="SolarPrime"
+      sector="Energia solar"
+      accent="amber"
+      nav={[
+        { label: "Simulador", href: "#simulador" },
+        { label: "Benefícios", href: "#beneficios" },
+        { label: "Como funciona", href: "#como-funciona" },
+        { label: "Dúvidas", href: "#faq" },
+      ]}
+      cta={{
+        label: "Simular economia",
+        message: "Olá! Quero simular energia solar para meu imóvel.",
+      }}
+    >
+      {children}
+    </ProjectShell>
+  );
 }

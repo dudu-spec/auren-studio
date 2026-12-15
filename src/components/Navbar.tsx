@@ -24,6 +24,9 @@ export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const closeRef = useRef<HTMLButtonElement>(null);
+  const menuBtnRef = useRef<HTMLButtonElement>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const wasOpen = useRef(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -46,8 +49,28 @@ export function Navbar() {
   useEffect(() => {
     if (!open) return;
     closeRef.current?.focus();
+    const dialog = dialogRef.current;
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setOpen(false);
+      if (event.key === "Escape") {
+        setOpen(false);
+        return;
+      }
+      if (event.key !== "Tab" || !dialog) return;
+      const focusables = Array.from(
+        dialog.querySelectorAll<HTMLElement>(
+          'a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])',
+        ),
+      ).filter((el) => el.offsetParent !== null || el === document.activeElement);
+      if (focusables.length === 0) return;
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
     };
     const onResize = () => {
       if (window.innerWidth >= 1024) setOpen(false);
@@ -58,6 +81,18 @@ export function Navbar() {
       window.removeEventListener("keydown", onKey);
       window.removeEventListener("resize", onResize);
     };
+  }, [open]);
+
+  // Ao fechar, devolve o foco para o botão que abriu o menu.
+  useEffect(() => {
+    if (open) {
+      wasOpen.current = true;
+      return;
+    }
+    if (wasOpen.current) {
+      wasOpen.current = false;
+      menuBtnRef.current?.focus({ preventScroll: true });
+    }
   }, [open]);
 
   return (
@@ -111,6 +146,7 @@ export function Navbar() {
           </div>
 
           <button
+            ref={menuBtnRef}
             type="button"
             onClick={() => setOpen(true)}
             aria-label={dict.common.menu}
@@ -124,6 +160,7 @@ export function Navbar() {
 
       {/* Mobile menu */}
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal={open || undefined}
         aria-label={dict.common.menu}

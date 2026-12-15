@@ -2,10 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import "./globals.css";
 import { LanguageProvider } from "@/lib/i18n";
-import { Navbar } from "@/components/Navbar";
-import { SkipLink } from "@/components/SkipLink";
-import { Footer } from "@/components/Footer";
-import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { SITE } from "@/lib/site";
 
 const inter = Inter({
@@ -81,13 +77,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </noscript>
       </head>
       <body className="grain flex min-h-full flex-col bg-ink font-sans text-cream">
-        <LanguageProvider>
-          <SkipLink />
-          <Navbar />
-          <main id="conteudo" tabIndex={-1} className="flex-1">{children}</main>
-          <Footer />
-          <WhatsAppFloat />
-        </LanguageProvider>
+        <LanguageProvider>{children}</LanguageProvider>
       </body>
     </html>
   );

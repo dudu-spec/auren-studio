@@ -1,24 +1,42 @@
-import type { Metadata, Viewport } from "next";
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { ProjectShell } from "@/components/projects/ProjectShell";
 
 export const metadata: Metadata = {
-  title: "Casa Verde Construtora | Construção Civil Residencial e Comercial - 25 Anos",
-  description: "Construtora com 25 anos de experiência. Obras residenciais, comerciais e reformas. Catálogo de obras, blog técnico, área do cliente. Solicite orçamento.",
+  title: {
+    absolute: "Casa Verde — Construtora: obras, processo e orçamento · AUREN",
+  },
+  description:
+    "Site institucional de construtora: serviços, portfólio de obras, processo em 5 etapas e pedido de orçamento via WhatsApp. Projeto conceitual desenvolvido pela AUREN.",
+  alternates: { canonical: "/projetos/casaverde" },
   openGraph: {
-    title: "Casa Verde Construtora | Construção de Qualidade",
-    description: "25 anos de experiência. Obras residenciais e comerciais. Catálogo de obras, área do cliente.",
+    title: "Casa Verde Construtora — Construir com clareza",
+    description:
+      "Residencial, comercial e reformas. Processo transparente, obra acompanhada de perto.",
     type: "website",
-    images: [{ url: "/og-casaverde.jpg", width: 1200, height: 630 }],
+    url: "/projetos/casaverde",
   },
   twitter: { card: "summary_large_image" },
-  robots: { index: true, follow: true },
 };
 
-export const viewport: Viewport = {
-  themeColor: "#08080a",
-  width: "device-width",
-  initialScale: 1,
-};
-
-export default function CasaVerdeLayout({ children }: { children: React.ReactNode }) {
-  return children;
+export default function CasaVerdeLayout({ children }: { children: ReactNode }) {
+  return (
+    <ProjectShell
+      name="Casa Verde"
+      sector="Construção civil"
+      accent="copper"
+      nav={[
+        { label: "Serviços", href: "#servicos" },
+        { label: "Obras", href: "#obras" },
+        { label: "Processo", href: "#processo" },
+        { label: "Orçamento", href: "#orcamento" },
+      ]}
+      cta={{
+        label: "Pedir orçamento",
+        message: "Olá! Quero um orçamento de obra com a Casa Verde Construtora.",
+      }}
+    >
+      {children}
+    </ProjectShell>
+  );
 }

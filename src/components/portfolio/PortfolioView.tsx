@@ -68,7 +68,6 @@ export function PortfolioView() {
                     project={project}
                     aspect={wide ? "aspect-[21/9]" : "aspect-[4/3]"}
                     large={wide}
-                    clickable={false}
                   />
                 </Reveal>
               );

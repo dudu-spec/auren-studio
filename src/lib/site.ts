@@ -15,7 +15,11 @@ export const SITE = {
     pt: "São Paulo · atendemos todo o Brasil",
     en: "São Paulo · working across Brazil",
   },
-  url: "https://auren.studio",
+  /**
+   * URL canônica do site. Defina NEXT_PUBLIC_SITE_URL na Vercel (ou no .env.local)
+   * quando o domínio próprio estiver configurado.
+   */
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://auren-studio-one.vercel.app",
 } as const;
 
 export function waLink(message: string) {

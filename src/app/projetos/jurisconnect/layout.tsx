@@ -1,24 +1,42 @@
-import type { Metadata, Viewport } from "next";
+import type { Metadata } from "next";
+import type { ReactNode } from "react";
+import { ProjectShell } from "@/components/projects/ProjectShell";
 
 export const metadata: Metadata = {
-  title: "JurisConnect | Marketplace de Advogados Especialistas - Agende Online",
-  description: "Encontre advogados por área e região. Agendamento online, avaliações reais, modelo SaaS para escritórios. 1000+ advogados verificados.",
+  title: {
+    absolute: "JurisConnect — Marketplace de advogados com busca por área · AUREN",
+  },
+  description:
+    "Landing page de legaltech: busca por área e região, perfis verificados, agendamento online e SaaS para escritórios. Projeto conceitual desenvolvido pela AUREN.",
+  alternates: { canonical: "/projetos/jurisconnect" },
   openGraph: {
-    title: "JurisConnect | Advogados Especialistas",
-    description: "Filtros por área/região, agendamento online, modelo SaaS. 1000+ advogados.",
+    title: "JurisConnect — Advocacia ao seu alcance",
+    description:
+      "Busque por área, compare perfis verificados e agende a consulta online.",
     type: "website",
-    images: [{ url: "/og-jurisconnect.jpg", width: 1200, height: 630 }],
+    url: "/projetos/jurisconnect",
   },
   twitter: { card: "summary_large_image" },
-  robots: { index: true, follow: true },
 };
 
-export const viewport: Viewport = {
-  themeColor: "#08080a",
-  width: "device-width",
-  initialScale: 1,
-};
-
-export default function JurisConnectLayout({ children }: { children: React.ReactNode }) {
-  return children;
+export default function JurisConnectLayout({ children }: { children: ReactNode }) {
+  return (
+    <ProjectShell
+      name="JurisConnect"
+      sector="Legaltech"
+      accent="indigo"
+      nav={[
+        { label: "Buscar advogado", href: "#busca" },
+        { label: "Áreas", href: "#areas" },
+        { label: "Para escritórios", href: "#escritorios" },
+        { label: "Dúvidas", href: "#faq" },
+      ]}
+      cta={{
+        label: "Buscar advogado",
+        message: "Olá! Preciso de um advogado e quero entender como funciona o JurisConnect.",
+      }}
+    >
+      {children}
+    </ProjectShell>
+  );
 }

@@ -60,11 +60,11 @@ export function HomeView() {
             </Reveal>
 
             <Reveal delay={260}>
-              <div className="mt-10 flex flex-wrap items-center gap-4">
-                <ActionLink href="/contato" variant="gold">
+              <div className="mt-10 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
+                <ActionLink href="/contato" variant="gold" className="w-full justify-center sm:w-auto">
                   {h.ctaButton ?? dict.common.startProject}
                 </ActionLink>
-                <ActionLink href="/portfolio" variant="outline">
+                <ActionLink href="/portfolio" variant="outline" className="w-full justify-center sm:w-auto">
                   {dict.common.viewWork}
                 </ActionLink>
               </div>
@@ -289,7 +289,7 @@ export function HomeView() {
             )}
             {projects[2] && (
               <Reveal delay={80} className="lg:col-span-12">
-                <ProjectCard project={projects[2]} aspect="aspect-[21/8]" />
+                <ProjectCard project={projects[2]} aspect="aspect-[16/9]" />
               </Reveal>
             )}
           </div>

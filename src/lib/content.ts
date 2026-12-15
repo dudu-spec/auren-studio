@@ -227,9 +227,11 @@ const pt: Dict = {
         type: "Landing page",
         year: "2025",
         blurb:
-          "Landing page de alta conversão para lançamento de nootrópico premium. Copy científico, provas sociais, garantia de 30 dias e integração com checkout Stripe. A/B testing nativo.",
+          "NeuroBoost — landing page de alta conversão para lançamento de nootrópico premium. Copy científico, provas sociais, garantia de 30 dias e pedido via WhatsApp.",
         palette: ["#0d1b1a", "#10b981"],
         featured: true,
+        href: "/projetos/neuroboost",
+        image: "/portfolio/case-neuroboost.jpg",
       },
       {
         name: "Projeto Energia Solar",
@@ -237,9 +239,11 @@ const pt: Dict = {
         type: "Landing page",
         year: "2025",
         blurb:
-          "Página de captação de leads B2B/B2C para instaladora de painéis solares. Calculadora de economia interativa, depoimentos em vídeo, formulário multi-etapa e CRM integrado.",
+          "SolarPrime — página de captação de leads B2B/B2C para instaladora de painéis solares. Calculadora de economia em tempo real, processo em 5 etapas e orçamento via WhatsApp.",
         palette: ["#1a1a0a", "#f59e0b"],
         featured: true,
+        href: "/projetos/solarprime",
+        image: "/portfolio/case-solarprime.jpg",
       },
       {
         name: "Projeto Legaltech",
@@ -247,9 +251,11 @@ const pt: Dict = {
         type: "Landing page",
         year: "2025",
         blurb:
-          "Landing para marketplace de advogados especialistas. Filtros por área/região, agendamento de consulta, modelo de assinatura SaaS para escritórios. Design sóbrio e autoridade.",
+          "JurisConnect — landing para marketplace de advogados especialistas. Filtros por área/região, busca com formulário, modelo de assinatura SaaS para escritórios. Design sóbrio e autoridade.",
         palette: ["#111418", "#6366f1"],
         featured: false,
+        href: "/projetos/jurisconnect",
+        image: "/portfolio/case-jurisconnect.jpg",
       },
       {
         name: "Projeto Construção Civil",
@@ -257,9 +263,11 @@ const pt: Dict = {
         type: "Site institucional",
         year: "2025",
         blurb:
-          "Site institucional para construtora de médio portfólio. Catálogo de obras com filtros, blog técnico para SEO, área de cliente com acompanhamento de obra e integração WhatsApp Business.",
+          "Casa Verde — site institucional para construtora de médio portfólio. Catálogo de obras, processo em 5 etapas, acompanhamento de obra e orçamento via WhatsApp Business.",
         palette: ["#1a1612", "#d97706"],
         featured: true,
+        href: "/projetos/casaverde",
+        image: "/portfolio/case-casaverde.jpg",
       },
     ],
   },
@@ -730,9 +738,11 @@ export const en: Dict = {
         type: "Landing page",
         year: "2025",
         blurb:
-          "High-conversion landing page for premium nootropic launch. Scientific copy, social proof, 30-day guarantee, Stripe checkout integration. Native A/B testing.",
+          "NeuroBoost — high-conversion landing page for a premium nootropic launch. Scientific copy, social proof, 30-day guarantee and WhatsApp ordering.",
         palette: ["#0d1b1a", "#10b981"],
         featured: true,
+        href: "/projetos/neuroboost",
+        image: "/portfolio/case-neuroboost.jpg",
       },
       {
         name: "Solar Energy Project",
@@ -740,9 +750,11 @@ export const en: Dict = {
         type: "Landing page",
         year: "2025",
         blurb:
-          "Lead capture page for solar panel installer (B2B/B2C). Interactive savings calculator, video testimonials, multi-step form, CRM integration.",
+          "SolarPrime — lead capture page for a solar installer (B2B/B2C). Real-time savings calculator, five-step process and WhatsApp quote requests.",
         palette: ["#1a1a0a", "#f59e0b"],
         featured: true,
+        href: "/projetos/solarprime",
+        image: "/portfolio/case-solarprime.jpg",
       },
       {
         name: "Legaltech Project",
@@ -750,9 +762,11 @@ export const en: Dict = {
         type: "Landing page",
         year: "2025",
         blurb:
-          "Marketplace landing for specialist lawyers. Practice area/region filters, consultation booking, SaaS subscription model for law firms. Sober design, authority feel.",
+          "JurisConnect — marketplace landing for specialist lawyers. Practice area/region filters, search form, SaaS subscription model for law firms. Sober, authoritative design.",
         palette: ["#111418", "#6366f1"],
         featured: false,
+        href: "/projetos/jurisconnect",
+        image: "/portfolio/case-jurisconnect.jpg",
       },
       {
         name: "Construction Project",
@@ -760,9 +774,11 @@ export const en: Dict = {
         type: "Business website",
         year: "2025",
         blurb:
-          "Institutional site for mid-sized construction company. Project portfolio with filters, technical blog for SEO, client portal with construction tracking, WhatsApp Business integration.",
+          "Casa Verde — institutional site for a mid-sized construction company. Project portfolio, five-step process, construction tracking and WhatsApp quote requests.",
         palette: ["#1a1612", "#d97706"],
         featured: true,
+        href: "/projetos/casaverde",
+        image: "/portfolio/case-casaverde.jpg",
       },
     ],
   },

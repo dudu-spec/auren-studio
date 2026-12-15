@@ -68,6 +68,18 @@ export function ProjectCard({
   }
 
   if (project.href) {
+    if (project.href.startsWith("/")) {
+      return (
+        <Link
+          href={project.href as Route}
+          className={`group block ${className}`}
+          aria-label={`${project.name} — ${project.type}`}
+        >
+          {content}
+        </Link>
+      );
+    }
+
     return (
       <a
         href={project.href}
