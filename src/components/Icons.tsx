@@ -189,6 +189,120 @@ export function IconLaunch(props: IconProps) {
   );
 }
 
+export function Sun(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+    </svg>
+  );
+}
+
+export function Calculator(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <rect x="3" y="3" width="18" height="18" rx="2" />
+      <path d="M7 9h10M7 13h10M7 17h6" />
+      <path d="M17 9v10" />
+      <circle cx="17.5" cy="17.5" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+export function Shield(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M12 2L3 7v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7l-9-5Z" />
+      <path d="M9 10v5M15 10v5" />
+    </svg>
+  );
+}
+
+export function Truck(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M3 18h18M5 18H3v-6h2M19 18h2v-6h-2M7 18V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v10" />
+      <circle cx="7" cy="18" r="2" />
+      <circle cx="17" cy="18" r="2" />
+    </svg>
+  );
+}
+
+export function Leaf(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M11 3a6 6 0 0 0-6 6c0 3 4.5 7.5 6 12 1.5-4.5 6-9 6-12a6 6 0 0 0-6-6Z" />
+      <path d="M11 3c2.5 0 4.5 2 4.5 4.5S13.5 10 11 10" />
+    </svg>
+  );
+}
+
+export function Home(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z" />
+      <path d="M9 22V12h6v10" />
+    </svg>
+  );
+}
+
+export function Building(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <rect x="3" y="3" width="18" height="18" rx="1" />
+      <path d="M7 9h10M7 13h10M7 17h10" />
+      <path d="M5 3v18M19 3v18" />
+    </svg>
+  );
+}
+
+export function Hammer(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M15 4.5V3a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v1.5" />
+      <path d="M19 7.5H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6" />
+      <path d="M9 5h6M9 9h6" />
+    </svg>
+  );
+}
+
+export function FileText(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z" />
+      <path d="M14 2v6h6" />
+      <path d="M10 12h6M10 16h4M10 20h2" />
+    </svg>
+  );
+}
+
+export function Calendar(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <rect x="3" y="4" width="18" height="18" rx="2" />
+      <path d="M16 2v4M8 2v4M3 10h18" />
+    </svg>
+  );
+}
+
+export function Sparkles(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M12 3v1M12 20v1M3 12h1M20 12h1M4.2 4.2l.7.7M19.1 19.1l.7.7M4.2 19.8l.7-.7M19.1 4.9l.7-.7" />
+      <path d="M8 8l1 1M16 16l1 1M8 16l1-1M16 8l1-1" />
+    </svg>
+  );
+}
+
+export function Brain(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M12 2a5 5 0 0 1 5 5c0 2-1 4-3 5-1 1-2 2-3 3-1 1-3 3-4 3a5 5 0 0 1-2-9c1-1 2-2 3-3 1-1 3-2 4-2 2 0 4 1 5 3 0 1.5.5 3 2 4" />
+      <path d="M12 22c4.5 0 8-3.5 8-8 0-1.5-.5-3-2-4" />
+    </svg>
+  );
+}
+
 const iconMap = {
   site: IconSite,
   landing: IconLanding,
